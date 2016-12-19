@@ -15,4 +15,4 @@
 
 >**ไปที่หน้า[ nooyoo-google-groups-php-api ](https://github.com/nooyoo/google-groups-php-api/)**
 
->**[nooyoo-google-groups-php-api-wiki-HOME-INFO-WIKIS](https://github.com/nooyoo/google-groups-php-api/wiki/HOME-INFO-WIKIS)**
+>**[nooyoo-google-groups-php-api-HOME-INFO-WIKIS](https://github.com/nooyoo/google-groups-php-api/HOME-INFO-WIKIS)**
