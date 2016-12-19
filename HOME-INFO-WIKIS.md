@@ -64,6 +64,7 @@ Github Mapping Collaborative Open file on Wikimedia:
 
 
 **# Google Groups PHP API All On GitHub** 
+![Google Groups:imgapi-support](https://lh3.googleusercontent.com/-a8t7eB4ctzE/WCs17t7WFXI/AAAAAAAABjQ/YAgxxx_5UVQsVT8ZEhrfzVPcZuHITaQPgCKgB/s1600/2016-11-15.gif)
 
 [google-groups-php-api](https://github.com/auzigog/google-groups-php-api/)  via  [@auzigog](https://github.com/auzigog/)  on github.
 
@@ -94,21 +95,16 @@ Wiki:
 
 
 
-# **TABLE ON SOCIAL**
+# **TABLE ON REVIEW RIGHT TO SOCIAL**
+
 
 ![Google Picasa Album-2016-11-20](https://lh3.googleusercontent.com/-BUPYOgQTFQs/WDQ9QFeCoRI/AAAAAAAABtU/amted_aK9kAvRXGLBgTDplwuYz1y7dM8ACJoC/w530-h786-p-rw/2016-11-20.png)
 
-**ADD MARK SOVIALMEDIA FACEBOOK, INSTAGRAM, LINKEDIA, TWITTER, PINTEREST, WEHEARTLOVE, TO ME!!!**
+
+**ADD MARK SOCAIL-MEDIA ONLONE LINKEDIN FACEBOOK, !!**
+
 
 * > [**FACEBOOK**](fb.me/@truenetworking)> 
-
-* > "[**INSTAGRAM**](https://www.instagram.com/bowneeboovie/)"
-
-* > "[**PINTEREST**](http://www.pinterest.com/pinterest.com/peyabownee/)"
-
-* > "[**WE-it**](http://www.weheartit.com/bowneeboovie/)"
-
-* > "[**TWITTER**](http://www.twitter.com/truelife_api/)"
 
 * > "[**LINKEDIN**](http://th.linkedin.com/in/jar-runee-142b85102)"
 
